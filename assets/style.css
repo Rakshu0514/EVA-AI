@@ -1,0 +1,318 @@
+/* =========================================
+   GLOBAL APP
+========================================= */
+
+header {
+    background: transparent !important;
+}
+
+[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+.block-container {
+    padding-top: 1rem;
+    max-width: 1400px;
+}
+
+/* =========================================
+   BACKGROUND
+========================================= */
+
+[data-testid="stAppViewContainer"] {
+    background: #FAFAFA;
+}
+
+/* =========================================
+   IMAGES
+========================================= */
+
+img {
+    border-radius: 20px;
+}
+
+/* =========================================
+   TITLES
+========================================= */
+
+h1,h2,h3,h4 {
+    color: #7F1D1D !important;
+}
+/* =========================================
+   ALERTS
+========================================= */
+
+[data-testid="stAlert"] {
+    background: rgba(255,255,255,0.35) !important;
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* =========================================
+   GREEN GLASS BUTTONS
+========================================= */
+
+.stButton > button {
+
+    width: 100%;
+    height: 3.2em;
+
+    background: #DC2626 !important;
+
+    color: white !important;
+
+    border: none !important;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 4px 12px rgba(
+            34,
+            197,
+            94,
+            0.25
+        );
+
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+
+    background: #B91C1C !important;
+
+    color: white !important;
+
+    transform: translateY(-2px);
+}
+
+.stButton > button:active {
+    transform: scale(0.98);
+}
+
+/* =========================================
+   METRIC CARDS
+========================================= */
+
+[data-testid="stMetric"] {
+
+    background: white !important;
+
+    border-left: 5px solid #DC2626;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow:
+        0 4px 12px rgba(
+            0,
+            0,
+            0,
+            0.08
+        );
+}
+
+/* =========================================
+   INPUT BOXES
+========================================= */
+
+.stTextInput input,
+.stTextArea textarea {
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.9
+    ) !important;
+
+    border: none !important;
+
+    border-radius: 15px !important;
+
+    box-shadow:
+        0 4px 15px rgba(
+            0,
+            0,
+            0,
+            0.08
+        );
+
+    color: #1B4332 !important;
+}
+
+/* =========================================
+   FILE UPLOADER
+========================================= */
+
+[data-testid="stFileUploader"] {
+
+    border-radius: 15px;
+
+    border: 2px dashed #2D6A4F;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.4
+    );
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+section[data-testid="stSidebar"] {
+
+    background: #FFFFFF !important;
+
+    border-right:
+    1px solid #E5E7EB;
+}
+
+/* Navigation Links */
+
+[data-testid="stSidebarNav"] a {
+
+    color: white !important;
+
+    font-weight: 600;
+
+    border-radius: 15px;
+
+    padding: 10px;
+
+    margin-bottom: 8px;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+
+[data-testid="stSidebarNav"] a:hover {
+
+    background:
+    rgba(
+        220,
+        38,
+        38,
+        0.10
+    ) !important;
+
+    color: #DC2626 !important;
+}
+
+/* Active Page */
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+
+    background: #DC2626 !important;
+
+    color: white !important;
+
+    font-weight: 700;
+
+    border-radius: 15px;
+}
+
+/* Force sidebar text color */
+
+[data-testid="stSidebarNav"] * {
+    color: #374151 !important;
+}
+
+/* =========================================
+   SUCCESS BOX
+========================================= */
+
+.stSuccess {
+
+    border-radius: 15px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+
+    text-align: center;
+
+    color: #DC2626;
+
+    margin-top: 30px;
+
+    font-size: 15px;
+}
+
+.stInfo,
+.stSuccess {
+
+    border-radius: 18px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.65
+    ) !important;
+
+    backdrop-filter: blur(10px);
+
+    border: none !important;
+
+    box-shadow:
+        0 4px 20px rgba(
+            0,
+            0,
+            0,
+            0.08
+        );
+}
+
+[data-testid="stMetricValue"] {
+    color: #1B4332 !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #DC2626 !important;
+    font-weight: 600 !important;
+}
+
+/* Force visible metric text */
+
+[data-testid="stMetricValue"] {
+    color: #1B4332 !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #2D6A4F !important;
+    font-weight: 600 !important;
+}
+
+/* Force markdown text visible */
+
+[data-testid="stMarkdownContainer"] p {
+    color: #1B4332 !important;
+}
+
+/* EVA AI Professional Theme */
+
+p,
+label,
+span,
+div {
+    color: #334155 !important;
+}
+
+hr {
+    border-color: #E2E8F0 !important;
+}
